@@ -1,6 +1,6 @@
 9977f1a3427c
 ================
-2023-01-14 17:31:21 UTC
+2023-01-14 18:23:39 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
 - <a href="#dev-container-info" id="toc-dev-container-info">Dev Container
@@ -18,7 +18,7 @@
     pip packages</a>
 
 *This report was generated from
-[`2b60974`](https://github.com/rocker-org/devcontainer-images/tree/2b6097487772d70c5d1a463c34e7b44fd5509566),
+[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
 and based on the amd64 architecture image.*
 
 ## Image info

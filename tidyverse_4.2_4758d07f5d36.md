@@ -1,9 +1,8 @@
-2fcb9014e353
+4758d07f5d36
 ================
-2023-01-14 17:31:17 UTC
+2023-01-14 18:23:35 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
-  - <a href="#platforms" id="toc-platforms">Platforms</a>
 - <a href="#dev-container-info" id="toc-dev-container-info">Dev Container
   info</a>
   - <a href="#the-devcontainer-info-commands-output"
@@ -19,32 +18,22 @@
     pip packages</a>
 
 *This report was generated from
-[`2b60974`](https://github.com/rocker-org/devcontainer-images/tree/2b6097487772d70c5d1a463c34e7b44fd5509566),
+[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-| name         | value                                                                                                                                                                                                         |
-|:-------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID      | `sha256:2fcb9014e353827be85dfbd20cb7d4517ec7e78aa28560350d7b2cffd33fa007`                                                                                                                                     |
-| RepoTags     | `ghcr.io/rocker-org/devcontainer/r-ver:4`, `ghcr.io/rocker-org/devcontainer/r-ver:4.2`                                                                                                                        |
-| RepoDigests  | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:c73f185352fca92b410ce4975d75d2c06fbb68a54bc4ddc440ced261c607d5fb`                                                                                               |
-| CreatedTime  | 2023-01-10T23:08:56.397249549Z                                                                                                                                                                                |
-| Size         | 1,745MB                                                                                                                                                                                                       |
-| Env          | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.2.2, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://packagemanager.posit.co/cran/__linux__/jammy/latest>, LANG=en_US.UTF-8 |
-| ExposedPorts |                                                                                                                                                                                                               |
-| Entrypoint   |                                                                                                                                                                                                               |
-| Cmd          | \["R"\]                                                                                                                                                                                                       |
-
-### Platforms
-
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
-
-| platform    | RepoDigests                                                                                                     |
-|:------------|:----------------------------------------------------------------------------------------------------------------|
-| linux/amd64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:ee6ef06f4213105e82fae524a89f0aab723c828fbd1b8f4aa1e76a7bdf3c10cb` |
-| linux/arm64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:3023d8825b42c2d0f2a50f53b514d794737355bfb90bfb263939d33db80dd6c7` |
+| name         | value                                                                                                                                                                                                                                                                                                                                   |
+|:-------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID      | `sha256:4758d07f5d36708b5f40f76a09544d96a463a2e1d5c887c15c27c9864adfcca3`                                                                                                                                                                                                                                                               |
+| RepoTags     | `ghcr.io/rocker-org/devcontainer/tidyverse:4`, `ghcr.io/rocker-org/devcontainer/tidyverse:4.2`                                                                                                                                                                                                                                          |
+| RepoDigests  | `ghcr.io/rocker-org/devcontainer/tidyverse@sha256:876fee7f880add2394c404b7674594c7ccfda2f8a0441fd8eafb99874c93f93b`                                                                                                                                                                                                                     |
+| CreatedTime  | 2023-01-10T23:07:21.862495102Z                                                                                                                                                                                                                                                                                                          |
+| Size         | 2,616MB                                                                                                                                                                                                                                                                                                                                 |
+| Env          | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.2.2, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://packagemanager.posit.co/cran/__linux__/jammy/latest>, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2022.12.0+353, DEFAULT_USER=rstudio, PANDOC_VERSION=default, QUARTO_VERSION=default |
+| ExposedPorts | 8787/tcp                                                                                                                                                                                                                                                                                                                                |
+| Entrypoint   |                                                                                                                                                                                                                                                                                                                                         |
+| Cmd          | \["/init"\]                                                                                                                                                                                                                                                                                                                             |
 
 ## Dev Container info
 
@@ -53,7 +42,7 @@ each platform are as follows.
 
     Development container image information
 
-    - Definition ID: r-ver
+    - Definition ID: tidyverse
     - Variant: 4.2
     - Source code repository: https://github.com/rocker-org/devcontainer-images
     - Source code revision: 0b170b6e845812e0561cb29c289ba0088373d51d
@@ -128,6 +117,7 @@ each platform are as follows.
 | dash                         | 0.5.11+git20210903+057cd650a4ed-3build1 |
 | debconf                      | 1.5.79ubuntu1                           |
 | debianutils                  | 5.5-1ubuntu2                            |
+| default-libmysqlclient-dev   | 1.0.8                                   |
 | dialog                       | 1.3-20211214-1                          |
 | diffutils                    | 1:3.8-0ubuntu2                          |
 | dirmngr                      | 2.2.27-3ubuntu2.1                       |
@@ -174,7 +164,10 @@ each platform are as follows.
 | iproute2                     | 5.15.0-1ubuntu2                         |
 | jq                           | 1.6-2.1ubuntu3                          |
 | less                         | 590-1build1                             |
+| lib32gcc-s1                  | 12.1.0-2ubuntu1\~22.04                  |
+| lib32stdc++6                 | 12.1.0-2ubuntu1\~22.04                  |
 | libacl1                      | 2.3.1-1                                 |
+| libapparmor1                 | 3.0.4-2ubuntu2.1                        |
 | libapt-pkg6.0                | 2.4.8                                   |
 | libasan6                     | 11.3.0-1ubuntu1\~22.04                  |
 | libassuan0                   | 2.5.5-1build1                           |
@@ -197,6 +190,7 @@ each platform are as follows.
 | libc-dev-bin                 | 2.35-0ubuntu3.1                         |
 | libc6                        | 2.35-0ubuntu3.1                         |
 | libc6-dev                    | 2.35-0ubuntu3.1                         |
+| libc6-i386                   | 2.35-0ubuntu3.1                         |
 | libcairo-gobject2            | 1.16.0-5ubuntu2                         |
 | libcairo-script-interpreter2 | 1.16.0-5ubuntu2                         |
 | libcairo2                    | 1.16.0-5ubuntu2                         |
@@ -206,6 +200,10 @@ each platform are as follows.
 | libcap2-bin                  | 1:2.44-1build3                          |
 | libcbor0.8                   | 0.8.0-2ubuntu1                          |
 | libcc1-0                     | 12.1.0-2ubuntu1\~22.04                  |
+| libclang-14-dev              | 1:14.0.0-1ubuntu1                       |
+| libclang-common-14-dev       | 1:14.0.0-1ubuntu1                       |
+| libclang-dev                 | 1:14.0-55\~exp2                         |
+| libclang1-14                 | 1:14.0.0-1ubuntu1                       |
 | libcom-err2                  | 1.46.5-2ubuntu1.1                       |
 | libcrypt-dev                 | 1:4.4.27-1                              |
 | libcrypt1                    | 1:4.4.27-1                              |
@@ -242,6 +240,7 @@ each platform are as follows.
 | libfreetype6-dev             | 2.11.1+dfsg-1ubuntu0.1                  |
 | libfribidi-dev               | 1.0.8-2ubuntu3.1                        |
 | libfribidi0                  | 1.0.8-2ubuntu3.1                        |
+| libgc1                       | 1:8.0.6-1.1build1                       |
 | libgcc-11-dev                | 11.3.0-1ubuntu1\~22.04                  |
 | libgcc-s1                    | 12.1.0-2ubuntu1\~22.04                  |
 | libgcrypt20                  | 1.9.4-3ubuntu3                          |
@@ -307,7 +306,9 @@ each platform are as follows.
 | liblapack3                   | 3.10.0-2ubuntu1                         |
 | libldap-2.5-0                | 2.5.13+dfsg-0ubuntu0.22.04.1            |
 | libllvm13                    | 1:13.0.1-2ubuntu2.1                     |
+| libllvm14                    | 1:14.0.0-1ubuntu1                       |
 | liblsan0                     | 12.1.0-2ubuntu1\~22.04                  |
+| libltdl7                     | 2.4.6-15build2                          |
 | liblttng-ust-common1         | 2.13.1-1ubuntu1                         |
 | liblttng-ust-ctl5            | 2.13.1-1ubuntu1                         |
 | liblttng-ust1                | 2.13.1-1ubuntu1                         |
@@ -329,6 +330,8 @@ each platform are as follows.
 | libmpc3                      | 1.2.1-2build1                           |
 | libmpdec3                    | 2.5.1-2build2                           |
 | libmpfr6                     | 4.1.0-3build3                           |
+| libmysqlclient-dev           | 8.0.31-0ubuntu0.22.04.1                 |
+| libmysqlclient21             | 8.0.31-0ubuntu0.22.04.1                 |
 | libncurses6                  | 6.3-2                                   |
 | libncursesw6                 | 6.3-2                                   |
 | libnettle8                   | 3.7.3-1build2                           |
@@ -339,6 +342,11 @@ each platform are as follows.
 | libnsl-dev                   | 1.3.0-2build2                           |
 | libnsl2                      | 1.3.0-2build2                           |
 | libnuma1                     | 2.0.14-3ubuntu2                         |
+| libobjc-11-dev               | 11.3.0-1ubuntu1\~22.04                  |
+| libobjc4                     | 12.1.0-2ubuntu1\~22.04                  |
+| libodbc2                     | 2.3.9-5                                 |
+| libodbccr2                   | 2.3.9-5                                 |
+| libodbcinst2                 | 2.3.9-5                                 |
 | libonig5                     | 6.9.7.1-2build1                         |
 | libopenblas-dev              | 0.3.20+ds-1                             |
 | libopenblas-pthread-dev      | 0.3.20+ds-1                             |
@@ -369,9 +377,14 @@ each platform are as follows.
 | libpng-dev                   | 1.6.37-3build5                          |
 | libpng16-16                  | 1.6.37-3build5                          |
 | libpopt0                     | 1.18-3build1                            |
+| libpq-dev                    | 14.6-0ubuntu0.22.04.1                   |
+| libpq5                       | 14.6-0ubuntu0.22.04.1                   |
 | libprocps8                   | 2:3.3.17-6ubuntu2                       |
 | libpsl5                      | 0.21.0-1.2build2                        |
 | libpthread-stubs0-dev        | 0.4-1build2                             |
+| libpython2-stdlib            | 2.7.18-3                                |
+| libpython2.7-minimal         | 2.7.18-13ubuntu1.1                      |
+| libpython2.7-stdlib          | 2.7.18-13ubuntu1.1                      |
 | libpython3-dev               | 3.10.6-1\~22.04                         |
 | libpython3-stdlib            | 3.10.6-1\~22.04                         |
 | libpython3.10                | 3.10.6-1\~22.04.2                       |
@@ -382,6 +395,7 @@ each platform are as follows.
 | libreadline8                 | 8.1.2-1                                 |
 | librtmp1                     | 2.4+20151223.gitfa8646d.1-2build4       |
 | libsasl2-2                   | 2.1.27+dfsg2-3ubuntu1.1                 |
+| libsasl2-dev                 | 2.1.27+dfsg2-3ubuntu1.1                 |
 | libsasl2-modules-db          | 2.1.27+dfsg2-3ubuntu1.1                 |
 | libseccomp2                  | 2.5.3-2ubuntu2                          |
 | libselinux1                  | 3.3-1build2                             |
@@ -396,6 +410,7 @@ each platform are as follows.
 | libsm6                       | 2:1.2.3-1build2                         |
 | libsmartcols1                | 2.37.2-4ubuntu3                         |
 | libsqlite3-0                 | 3.37.2-2ubuntu0.1                       |
+| libsqlite3-dev               | 3.37.2-2ubuntu0.1                       |
 | libss2                       | 1.46.5-2ubuntu1.1                       |
 | libssh-4                     | 0.9.6-2build1                           |
 | libssh2-1                    | 1.10.0-3                                |
@@ -413,6 +428,7 @@ each platform are as follows.
 | libtiff-opengl               | 4.3.0-6ubuntu0.3                        |
 | libtiff-tools                | 4.3.0-6ubuntu0.3                        |
 | libtiff5                     | 4.3.0-6ubuntu0.3                        |
+| libtiff5-dev                 | 4.3.0-6ubuntu0.3                        |
 | libtiffxx5                   | 4.3.0-6ubuntu0.3                        |
 | libtinfo6                    | 6.3-2                                   |
 | libtirpc-common              | 1.3.2-2ubuntu0.1                        |
@@ -458,8 +474,10 @@ each platform are as follows.
 | libxrender1                  | 1:0.9.10-1build4                        |
 | libxshmfence1                | 1.3-1build4                             |
 | libxtables12                 | 1.8.7-1ubuntu5                          |
+| libxtst6                     | 2:1.2.3-1build4                         |
 | libxxf86vm1                  | 1:1.1.4-1build3                         |
 | libxxhash0                   | 0.8.1-1                                 |
+| libzstd-dev                  | 1.4.8+dfsg-3build1                      |
 | libzstd1                     | 1.4.8+dfsg-3build1                      |
 | linux-libc-dev               | 5.15.0-57.63                            |
 | locales                      | 2.35-0ubuntu3.1                         |
@@ -475,6 +493,7 @@ each platform are as follows.
 | mawk                         | 1.3.4.20200120-3                        |
 | media-types                  | 7.0.0                                   |
 | mount                        | 2.37.2-4ubuntu3                         |
+| mysql-common                 | 5.8+1.0.8                               |
 | nano                         | 6.2-1                                   |
 | ncdu                         | 1.15.1-1                                |
 | ncurses-base                 | 6.3-2                                   |
@@ -483,7 +502,6 @@ each platform are as follows.
 | ocaml-base                   | 4.13.1-3ubuntu1                         |
 | openssh-client               | 1:8.9p1-3ubuntu0.1                      |
 | openssl                      | 3.0.2-0ubuntu1.7                        |
-| pandoc                       | 2.19.2-1                                |
 | passwd                       | 1:4.8.1-2ubuntu2.1                      |
 | perl                         | 5.34.0-3ubuntu1.1                       |
 | perl-base                    | 5.34.0-3ubuntu1.1                       |
@@ -492,6 +510,13 @@ each platform are as follows.
 | pkg-config                   | 0.29.2-1ubuntu3                         |
 | procps                       | 2:3.3.17-6ubuntu2                       |
 | psmisc                       | 23.4-2build3                            |
+| pwgen                        | 2.08-2build1                            |
+| python-pkg-resources         | 44.1.1-1.2                              |
+| python-setuptools            | 44.1.1-1.2                              |
+| python2                      | 2.7.18-3                                |
+| python2-minimal              | 2.7.18-3                                |
+| python2.7                    | 2.7.18-13ubuntu1.1                      |
+| python2.7-minimal            | 2.7.18-13ubuntu1.1                      |
 | python3                      | 3.10.6-1\~22.04                         |
 | python3-dev                  | 3.10.6-1\~22.04                         |
 | python3-distutils            | 3.10.6-1\~22.04                         |
@@ -506,6 +531,7 @@ each platform are as follows.
 | python3.10-minimal           | 3.10.6-1\~22.04.2                       |
 | readline-common              | 8.1.2-1                                 |
 | rpcsvc-proto                 | 1.4.2-0ubuntu6                          |
+| rstudio-server               | 2022.12.0+353                           |
 | rsync                        | 3.2.3-8ubuntu3.1                        |
 | sed                          | 4.8-1ubuntu2                            |
 | sensible-utils               | 0.0.17                                  |
@@ -517,6 +543,8 @@ each platform are as follows.
 | tzdata                       | 2022g-0ubuntu0.22.04.1                  |
 | ubuntu-keyring               | 2021.03.26                              |
 | ucf                          | 3.0043                                  |
+| unixodbc-common              | 2.3.9-5                                 |
+| unixodbc-dev                 | 2.3.9-5                                 |
 | unzip                        | 6.0-26ubuntu3.1                         |
 | usrmerge                     | 25ubuntu2                               |
 | util-linux                   | 2.37.2-4ubuntu3                         |
@@ -539,60 +567,95 @@ each platform are as follows.
 
 | package        | version    |
 |:---------------|:-----------|
+| arrow          | 10.0.1     |
 | askpass        | 1.1        |
+| assertthat     | 0.2.1      |
 | backports      | 1.4.1      |
 | base64enc      | 0.1-3      |
 | BH             | 1.78.0-0   |
+| BiocManager    | 1.30.19    |
+| bit            | 4.0.5      |
+| bit64          | 4.0.5      |
+| blob           | 1.2.3      |
 | brew           | 1.0-8      |
 | brio           | 1.1.3      |
+| broom          | 1.0.2      |
 | bslib          | 0.4.2      |
 | cachem         | 1.0.6      |
 | callr          | 3.7.3      |
-| cli            | 3.6.0      |
+| cellranger     | 1.1.0      |
+| cli            | 3.5.0      |
 | clipr          | 0.8.0      |
 | collections    | 0.3.7      |
+| colorspace     | 2.0-3      |
 | commonmark     | 1.8.1      |
 | cpp11          | 0.4.3      |
 | crayon         | 1.5.2      |
 | credentials    | 1.3.2      |
 | curl           | 4.3.3      |
 | cyclocomp      | 1.1.0      |
+| data.table     | 1.14.6     |
+| DBI            | 1.1.3      |
+| dbplyr         | 2.2.1      |
 | desc           | 1.4.2      |
 | devtools       | 2.4.5      |
 | diffobj        | 0.3.5      |
 | digest         | 0.6.31     |
 | docopt         | 0.7.1      |
 | downlit        | 0.4.2      |
+| dplyr          | 1.0.10     |
+| dtplyr         | 1.2.2      |
+| duckdb         | 0.6.1      |
 | ellipsis       | 0.3.2      |
 | evaluate       | 0.19       |
 | fansi          | 1.0.3      |
+| farver         | 2.1.1      |
 | fastmap        | 1.1.0      |
 | fontawesome    | 0.4.0      |
+| forcats        | 0.5.2      |
 | fs             | 1.5.2      |
+| fst            | 0.9.8      |
+| fstcore        | 0.9.12     |
+| gargle         | 1.2.1      |
+| generics       | 0.1.3      |
 | gert           | 1.9.2      |
+| ggplot2        | 3.4.0      |
 | gh             | 1.3.1      |
 | gitcreds       | 0.1.2      |
 | glue           | 1.6.2      |
-| highr          | 0.10       |
+| googledrive    | 2.0.0      |
+| googlesheets4  | 1.0.1      |
+| gtable         | 0.3.1      |
+| haven          | 2.5.1      |
+| highr          | 0.9        |
+| hms            | 1.1.2      |
 | htmltools      | 0.5.4      |
-| htmlwidgets    | 1.6.1      |
+| htmlwidgets    | 1.6.0      |
 | httpgd         | 1.3.0      |
 | httpuv         | 1.6.7      |
 | httr           | 1.4.4      |
+| ids            | 1.0.1      |
 | ini            | 0.3.1      |
+| isoband        | 0.2.7      |
 | jquerylib      | 0.1.4      |
 | jsonlite       | 1.8.4      |
 | knitr          | 1.41       |
+| labeling       | 0.4.2      |
+| Lahman         | 10.0-1     |
 | languageserver | 0.3.15     |
 | later          | 1.3.0      |
 | lazyeval       | 0.2.2      |
 | lifecycle      | 1.0.3      |
 | lintr          | 3.0.2      |
 | littler        | 0.3.17     |
+| lubridate      | 1.9.0      |
 | magrittr       | 2.0.3      |
 | memoise        | 2.0.1      |
 | mime           | 0.12       |
 | miniUI         | 0.1.1.1    |
+| modelr         | 0.1.10     |
+| munsell        | 0.5.0      |
+| nycflights13   | 1.0.2      |
 | openssl        | 2.0.5      |
 | pak            | 0.3.1.9999 |
 | pillar         | 1.8.1      |
@@ -600,10 +663,12 @@ each platform are as follows.
 | pkgconfig      | 2.0.3      |
 | pkgdown        | 2.0.7      |
 | pkgload        | 1.3.2      |
+| plogr          | 0.2.0      |
 | praise         | 1.0.0      |
 | prettyunits    | 1.1.1      |
 | processx       | 3.8.0      |
 | profvis        | 0.3.7      |
+| progress       | 1.2.2      |
 | promises       | 1.2.0.1    |
 | ps             | 1.7.2      |
 | purrr          | 1.0.0      |
@@ -615,18 +680,29 @@ each platform are as follows.
 | ragg           | 1.2.4      |
 | rappdirs       | 0.3.3      |
 | rcmdcheck      | 1.4.0      |
+| RColorBrewer   | 1.1-3      |
 | Rcpp           | 1.0.9      |
+| readr          | 2.1.3      |
+| readxl         | 1.4.1      |
+| rematch        | 1.0.1      |
 | rematch2       | 2.1.2      |
 | remotes        | 2.4.2      |
 | renv           | 0.16.0     |
+| reprex         | 2.0.2      |
 | rex            | 1.2.1      |
 | rlang          | 1.0.6      |
+| RMariaDB       | 1.2.2      |
 | rmarkdown      | 2.19       |
 | roxygen2       | 7.2.3      |
+| RPostgres      | 1.4.4      |
 | rprojroot      | 2.0.3      |
+| RSQLite        | 2.2.19     |
 | rstudioapi     | 0.14       |
 | rversions      | 2.1.2      |
+| rvest          | 1.0.3      |
 | sass           | 0.4.4      |
+| scales         | 1.2.1      |
+| selectr        | 0.4-2      |
 | sessioninfo    | 1.2.2      |
 | shiny          | 1.7.4      |
 | sourcetools    | 0.1.7      |
@@ -638,16 +714,24 @@ each platform are as follows.
 | testthat       | 3.1.6      |
 | textshaping    | 0.3.6      |
 | tibble         | 3.1.8      |
+| tidyr          | 1.2.1      |
+| tidyselect     | 1.2.0      |
+| tidyverse      | 1.3.2      |
+| timechange     | 0.1.1      |
 | tinytex        | 0.43       |
+| tzdb           | 0.3.0      |
 | urlchecker     | 1.0.1      |
 | usethis        | 2.1.6      |
 | utf8           | 1.2.2      |
+| uuid           | 1.1-0      |
 | vctrs          | 0.5.1      |
+| viridisLite    | 0.4.1      |
+| vroom          | 1.6.0      |
 | vscDebugger    | 0.5.2      |
 | waldo          | 0.4.0      |
 | whisker        | 0.4.1      |
 | withr          | 2.5.0      |
-| xfun           | 0.36       |
+| xfun           | 0.35       |
 | xml2           | 1.3.3      |
 | xmlparsedata   | 1.0.5      |
 | xopen          | 1.0.0      |
