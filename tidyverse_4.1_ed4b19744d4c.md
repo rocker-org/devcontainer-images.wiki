@@ -1,6 +1,6 @@
 ed4b19744d4c
 ================
-2023-03-15 17:39:59 UTC
+2023-03-16 14:42:13 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -19,7 +19,7 @@ ed4b19744d4c
     pip packages</a>
 
 *This report was generated from
-[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
+[`dc47508`](https://github.com/rocker-org/devcontainer-images/tree/dc47508563c79b5cd3eef61ab04d502956ac0334),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -38,13 +38,11 @@ and based on the amd64 architecture image.*
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                                         |
-|:----------------|:--------------------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `ghcr.io/rocker-org/devcontainer/tidyverse@sha256:1cc4b103cc3ef01d73e89715d672c6fa191aa33f648f935ef62f6df2b99b0097` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/tidyverse@sha256:fe0baaf13f675675b015f485cd6804883c9fa64c01156076e4fcd7e7dbd391fc` |
+| platform    | RepoDigests                                                                                                         |
+|:------------|:--------------------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `ghcr.io/rocker-org/devcontainer/tidyverse@sha256:1cc4b103cc3ef01d73e89715d672c6fa191aa33f648f935ef62f6df2b99b0097` |
 
 ## Dev Container info
 

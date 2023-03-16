@@ -1,6 +1,6 @@
 dee98e517a25
 ================
-2023-03-15 17:39:58 UTC
+2023-03-16 14:42:13 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -19,7 +19,7 @@ dee98e517a25
     pip packages</a>
 
 *This report was generated from
-[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
+[`dc47508`](https://github.com/rocker-org/devcontainer-images/tree/dc47508563c79b5cd3eef61ab04d502956ac0334),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -38,13 +38,11 @@ and based on the amd64 architecture image.*
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                                          |
-|:----------------|:---------------------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `ghcr.io/rocker-org/devcontainer/geospatial@sha256:04fb98ab2c0d4578fc04368dfa4657240c9a50e73291968decb24acf03afd501` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/geospatial@sha256:3107f4defd1a8129e6dcb8649ad1deb156be2e315209f7e493a3ad4539bfb45d` |
+| platform    | RepoDigests                                                                                                          |
+|:------------|:---------------------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `ghcr.io/rocker-org/devcontainer/geospatial@sha256:04fb98ab2c0d4578fc04368dfa4657240c9a50e73291968decb24acf03afd501` |
 
 ## Dev Container info
 

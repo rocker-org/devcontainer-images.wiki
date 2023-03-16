@@ -1,6 +1,6 @@
 97db99920795
 ================
-2023-03-15 17:39:56 UTC
+2023-03-16 14:42:11 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -19,7 +19,7 @@
     pip packages</a>
 
 *This report was generated from
-[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
+[`dc47508`](https://github.com/rocker-org/devcontainer-images/tree/dc47508563c79b5cd3eef61ab04d502956ac0334),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -38,15 +38,12 @@ and based on the amd64 architecture image.*
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                                     |
-|:----------------|:----------------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:7ed532acd49caec096c01c0f297003b8a1c911a167580f7cb31b4afed5c7623d` |
-| linux/arm64     | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:6746e3c0ce22e1ba75dbe7debeec375d0db77856b9e45b4846a8356ca850cde3` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:b08a27a8ddcff1a7197e6f876b5f48cb8ac3f1125539468b8cc6dc1c10b31f74` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:102e2eb0cf9dba67dc012e889d5441089af56dcde09f3fcdfba5ccf31801837f` |
+| platform    | RepoDigests                                                                                                     |
+|:------------|:----------------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:7ed532acd49caec096c01c0f297003b8a1c911a167580f7cb31b4afed5c7623d` |
+| linux/arm64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:6746e3c0ce22e1ba75dbe7debeec375d0db77856b9e45b4846a8356ca850cde3` |
 
 ## Dev Container info
 

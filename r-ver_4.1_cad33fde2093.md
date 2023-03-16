@@ -1,6 +1,6 @@
 cad33fde2093
 ================
-2023-03-15 17:39:57 UTC
+2023-03-16 14:42:12 UTC
 
 - <a href="#image-info" id="toc-image-info">Image info</a>
   - <a href="#platforms" id="toc-platforms">Platforms</a>
@@ -19,7 +19,7 @@ cad33fde2093
     pip packages</a>
 
 *This report was generated from
-[`d55046c`](https://github.com/rocker-org/devcontainer-images/tree/d55046c521d0b05f0e4f25b7b374e5685ca72d12),
+[`dc47508`](https://github.com/rocker-org/devcontainer-images/tree/dc47508563c79b5cd3eef61ab04d502956ac0334),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -38,15 +38,12 @@ and based on the amd64 architecture image.*
 
 ### Platforms
 
-This image was created by a multi-architecture build. The digests for
-each platform are as follows.
+The digests for each platform are as follows.
 
-| platform        | RepoDigests                                                                                                     |
-|:----------------|:----------------------------------------------------------------------------------------------------------------|
-| linux/amd64     | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:c6cfcdf3330e4161defcdef25e5dc7d26550c959bf62390276692c8a191234ff` |
-| linux/arm64     | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:ff3afb249c7cbad487c24b98cca706835ce95b1208fc1d8b7c579354c6f8b79a` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:b0fe4464368473da049c6d2d25e9086ead194acb5602b651e13e0a0cd0024198` |
-| unknown/unknown | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:03a3305efe44f0e2372315d116ae02a698395136887f7e6850e26f8861934120` |
+| platform    | RepoDigests                                                                                                     |
+|:------------|:----------------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:c6cfcdf3330e4161defcdef25e5dc7d26550c959bf62390276692c8a191234ff` |
+| linux/arm64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:ff3afb249c7cbad487c24b98cca706835ce95b1208fc1d8b7c579354c6f8b79a` |
 
 ## Dev Container info
 
