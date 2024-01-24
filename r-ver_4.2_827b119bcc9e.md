@@ -1,0 +1,698 @@
+827b119bcc9e
+================
+2024-01-24 07:09:16 UTC
+
+- [Image info](#image-info)
+  - [Platforms](#platforms)
+- [Dev Container info](#dev-container-info)
+  - [The `devcontainer-info` command's
+    output](#the-devcontainer-info-commands-output)
+  - [Dev Container metadata](#dev-container-metadata)
+- [Installed packages](#installed-packages)
+  - [apt packages](#apt-packages)
+  - [R packages](#r-packages)
+  - [Python3 pip packages](#python3-pip-packages)
+
+*This report was generated from
+[`a9c28d2`](https://github.com/rocker-org/devcontainer-images/tree/a9c28d2b89cc7ab2d4f3b546ca0168c241391112),
+and based on the amd64 architecture image.*
+
+## Image info
+
+| name         | value                                                                                                                                                                                                             |
+|:-------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID      | `sha256:827b119bcc9ed0bc938743d8bdae260e5b4dd96fefb7b28f638b4a1f1858891f`                                                                                                                                         |
+| RepoTags     | `ghcr.io/rocker-org/devcontainer/r-ver:4.2`                                                                                                                                                                       |
+| RepoDigests  | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:bf50d954a69e0f61e76758c8c8042e7911be208936a7f2a79442588bf1981e19`                                                                                                   |
+| CreatedTime  | 2024-01-24T05:38:17.746308106Z                                                                                                                                                                                    |
+| Size         | 1,619MB                                                                                                                                                                                                           |
+| Env          | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.2.3, R_HOME=/usr/local/lib/R, TZ=Etc/UTC, CRAN=<https://packagemanager.posit.co/cran/__linux__/jammy/2023-04-20>, LANG=en_US.UTF-8 |
+| ExposedPorts |                                                                                                                                                                                                                   |
+| Entrypoint   |                                                                                                                                                                                                                   |
+| Cmd          | \["R"\]                                                                                                                                                                                                           |
+
+### Platforms
+
+The digests for each platform are as follows.
+
+| platform    | RepoDigests                                                                                                     |
+|:------------|:----------------------------------------------------------------------------------------------------------------|
+| linux/amd64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:daf14a7e70c0308b81836d52c0141814bc034c0a64da4a93bdd2d2b82d213c07` |
+| linux/arm64 | `ghcr.io/rocker-org/devcontainer/r-ver@sha256:f3ecedd4bf787f34848affb6ab79a063ac99a680e3a617431f550aaec31fc8f8` |
+
+## Dev Container info
+
+### The `devcontainer-info` command's output
+
+
+    Development container image information
+
+    - Definition ID: r-ver
+    - Variant: 4.2
+    - Source code repository: https://github.com/rocker-org/devcontainer-images
+    - Source code revision: a9c28d2b89cc7ab2d4f3b546ca0168c241391112
+    - Timestamp: Wed Jan 24 05:36:01 UTC 2024
+
+### Dev Container metadata
+
+``` json
+[
+    {
+        "id": "ghcr.io/devcontainers/features/common-utils:2"
+    },
+    {
+        "id": "ghcr.io/rocker-org/devcontainer-features/r-rig:1",
+        "customizations": {
+            "vscode": {
+                "extensions": [
+                    "REditorSupport.r"
+                ],
+                "settings": {
+                    "[r]": {
+                        "editor.wordSeparators": "`~!@#%$^&*()-=+[{]}\\|;:'\",<>/?"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "customizations": {
+            "vscode": {
+                "extensions": [
+                    "RDebugger.r-debugger"
+                ],
+                "settings": {
+                    "r.rterm.linux": "/usr/local/bin/radian",
+                    "r.bracketedPaste": true,
+                    "r.plot.useHttpgd": true
+                }
+            }
+        },
+        "remoteUser": "rstudio"
+    }
+]
+ 
+```
+
+## Installed packages
+
+### apt packages
+
+| package                      | version                                 |
+|:-----------------------------|:----------------------------------------|
+| adduser                      | 3.118ubuntu5                            |
+| apt                          | 2.4.11                                  |
+| apt-transport-https          | 2.4.11                                  |
+| apt-utils                    | 2.4.11                                  |
+| base-files                   | 12ubuntu4.5                             |
+| base-passwd                  | 3.5.52build1                            |
+| bash                         | 5.1-6ubuntu1                            |
+| bash-completion              | 1:2.11-5ubuntu1                         |
+| binutils                     | 2.38-4ubuntu2.5                         |
+| binutils-common              | 2.38-4ubuntu2.5                         |
+| binutils-x86-64-linux-gnu    | 2.38-4ubuntu2.5                         |
+| bsdextrautils                | 2.37.2-4ubuntu3                         |
+| bsdutils                     | 1:2.37.2-4ubuntu3                       |
+| bzip2                        | 1.0.8-5build1                           |
+| ca-certificates              | 20230311ubuntu0.22.04.1                 |
+| coreutils                    | 8.32-4.1ubuntu1                         |
+| cpp                          | 4:11.2.0-1ubuntu1                       |
+| cpp-11                       | 11.4.0-1ubuntu1~22.04                   |
+| curl                         | 7.81.0-1ubuntu1.15                      |
+| dash                         | 0.5.11+git20210903+057cd650a4ed-3build1 |
+| debconf                      | 1.5.79ubuntu1                           |
+| debianutils                  | 5.5-1ubuntu2                            |
+| dialog                       | 1.3-20211214-1                          |
+| diffutils                    | 1:3.8-0ubuntu2                          |
+| dirmngr                      | 2.2.27-3ubuntu2.1                       |
+| distro-info-data             | 0.52ubuntu0.6                           |
+| dpkg                         | 1.21.1ubuntu2.2                         |
+| e2fsprogs                    | 1.46.5-2ubuntu1.1                       |
+| file                         | 1:5.41-3ubuntu0.1                       |
+| findutils                    | 4.8.0-1ubuntu3                          |
+| fontconfig                   | 2.13.1-4.2ubuntu5                       |
+| fontconfig-config            | 2.13.1-4.2ubuntu5                       |
+| fonts-texgyre                | 20180621-3.1                            |
+| freeglut3                    | 2.8.1-6                                 |
+| g++                          | 4:11.2.0-1ubuntu1                       |
+| g++-11                       | 11.4.0-1ubuntu1~22.04                   |
+| gcc                          | 4:11.2.0-1ubuntu1                       |
+| gcc-11                       | 11.4.0-1ubuntu1~22.04                   |
+| gcc-11-base                  | 11.4.0-1ubuntu1~22.04                   |
+| gcc-12-base                  | 12.3.0-1ubuntu1~22.04                   |
+| gfortran                     | 4:11.2.0-1ubuntu1                       |
+| gfortran-11                  | 11.4.0-1ubuntu1~22.04                   |
+| gir1.2-glib-2.0              | 1.72.0-1                                |
+| gir1.2-harfbuzz-0.0          | 2.7.4-1ubuntu3.1                        |
+| git                          | 1:2.34.1-1ubuntu1.10                    |
+| git-man                      | 1:2.34.1-1ubuntu1.10                    |
+| gnupg                        | 2.2.27-3ubuntu2.1                       |
+| gnupg-l10n                   | 2.2.27-3ubuntu2.1                       |
+| gnupg-utils                  | 2.2.27-3ubuntu2.1                       |
+| gnupg2                       | 2.2.27-3ubuntu2.1                       |
+| gpg                          | 2.2.27-3ubuntu2.1                       |
+| gpg-agent                    | 2.2.27-3ubuntu2.1                       |
+| gpg-wks-client               | 2.2.27-3ubuntu2.1                       |
+| gpg-wks-server               | 2.2.27-3ubuntu2.1                       |
+| gpgconf                      | 2.2.27-3ubuntu2.1                       |
+| gpgsm                        | 2.2.27-3ubuntu2.1                       |
+| gpgv                         | 2.2.27-3ubuntu2.1                       |
+| grep                         | 3.7-1build1                             |
+| groff-base                   | 1.22.4-8build1                          |
+| gsfonts                      | 1:8.11+urwcyr1.0.7~pre44-4.5            |
+| gzip                         | 1.10-4ubuntu4.1                         |
+| hostname                     | 3.23ubuntu2                             |
+| htop                         | 3.0.5-7build2                           |
+| icu-devtools                 | 70.1-2                                  |
+| init-system-helpers          | 1.62                                    |
+| iproute2                     | 5.15.0-1ubuntu2                         |
+| jq                           | 1.6-2.1ubuntu3                          |
+| less                         | 590-1ubuntu0.22.04.1                    |
+| libacl1                      | 2.3.1-1                                 |
+| libapt-pkg6.0                | 2.4.11                                  |
+| libasan6                     | 11.4.0-1ubuntu1~22.04                   |
+| libassuan0                   | 2.5.5-1build1                           |
+| libatomic1                   | 12.3.0-1ubuntu1~22.04                   |
+| libattr1                     | 1:2.5.1-1build1                         |
+| libaudit-common              | 1:3.0.7-1build1                         |
+| libaudit1                    | 1:3.0.7-1build1                         |
+| libbinutils                  | 2.38-4ubuntu2.5                         |
+| libblas-dev                  | 3.10.0-2ubuntu1                         |
+| libblas3                     | 3.10.0-2ubuntu1                         |
+| libblkid-dev                 | 2.37.2-4ubuntu3                         |
+| libblkid1                    | 2.37.2-4ubuntu3                         |
+| libbpf0                      | 1:0.5.0-1ubuntu22.04.1                  |
+| libbrotli-dev                | 1.0.9-2build6                           |
+| libbrotli1                   | 1.0.9-2build6                           |
+| libbsd0                      | 0.11.5-1                                |
+| libbz2-1.0                   | 1.0.8-5build1                           |
+| libbz2-ocaml                 | 0.7.0-1build1                           |
+| libc-bin                     | 2.35-0ubuntu3.6                         |
+| libc-dev-bin                 | 2.35-0ubuntu3.6                         |
+| libc6                        | 2.35-0ubuntu3.6                         |
+| libc6-dev                    | 2.35-0ubuntu3.6                         |
+| libcairo-gobject2            | 1.16.0-5ubuntu2                         |
+| libcairo-script-interpreter2 | 1.16.0-5ubuntu2                         |
+| libcairo2                    | 1.16.0-5ubuntu2                         |
+| libcairo2-dev                | 1.16.0-5ubuntu2                         |
+| libcap-ng0                   | 0.7.9-2.2build3                         |
+| libcap2                      | 1:2.44-1ubuntu0.22.04.1                 |
+| libcap2-bin                  | 1:2.44-1ubuntu0.22.04.1                 |
+| libcbor0.8                   | 0.8.0-2ubuntu1                          |
+| libcc1-0                     | 12.3.0-1ubuntu1~22.04                   |
+| libcom-err2                  | 1.46.5-2ubuntu1.1                       |
+| libcrypt-dev                 | 1:4.4.27-1                              |
+| libcrypt1                    | 1:4.4.27-1                              |
+| libctf-nobfd0                | 2.38-4ubuntu2.5                         |
+| libctf0                      | 2.38-4ubuntu2.5                         |
+| libcurl3-gnutls              | 7.81.0-1ubuntu1.15                      |
+| libcurl4                     | 7.81.0-1ubuntu1.15                      |
+| libcurl4-openssl-dev         | 7.81.0-1ubuntu1.15                      |
+| libdatrie1                   | 0.2.13-2                                |
+| libdb5.3                     | 5.3.28+dfsg1-0.8ubuntu3                 |
+| libdebconfclient0            | 0.261ubuntu1                            |
+| libdeflate-dev               | 1.10-2                                  |
+| libdeflate0                  | 1.10-2                                  |
+| libdpkg-perl                 | 1.21.1ubuntu2.2                         |
+| libdrm-amdgpu1               | 2.4.113-2~ubuntu0.22.04.1               |
+| libdrm-common                | 2.4.113-2~ubuntu0.22.04.1               |
+| libdrm-intel1                | 2.4.113-2~ubuntu0.22.04.1               |
+| libdrm-nouveau2              | 2.4.113-2~ubuntu0.22.04.1               |
+| libdrm-radeon1               | 2.4.113-2~ubuntu0.22.04.1               |
+| libdrm2                      | 2.4.113-2~ubuntu0.22.04.1               |
+| libedit2                     | 3.1-20210910-1build1                    |
+| libelf1                      | 0.186-1build1                           |
+| liberror-perl                | 0.17029-1                               |
+| libexpat1                    | 2.4.7-1ubuntu0.2                        |
+| libexpat1-dev                | 2.4.7-1ubuntu0.2                        |
+| libext2fs2                   | 1.46.5-2ubuntu1.1                       |
+| libffi-dev                   | 3.4.2-4                                 |
+| libffi8                      | 3.4.2-4                                 |
+| libfido2-1                   | 1.10.0-1                                |
+| libfontconfig-dev            | 2.13.1-4.2ubuntu5                       |
+| libfontconfig1               | 2.13.1-4.2ubuntu5                       |
+| libfontconfig1-dev           | 2.13.1-4.2ubuntu5                       |
+| libfreetype-dev              | 2.11.1+dfsg-1ubuntu0.2                  |
+| libfreetype6                 | 2.11.1+dfsg-1ubuntu0.2                  |
+| libfreetype6-dev             | 2.11.1+dfsg-1ubuntu0.2                  |
+| libfribidi-dev               | 1.0.8-2ubuntu3.1                        |
+| libfribidi0                  | 1.0.8-2ubuntu3.1                        |
+| libgcc-11-dev                | 11.4.0-1ubuntu1~22.04                   |
+| libgcc-s1                    | 12.3.0-1ubuntu1~22.04                   |
+| libgcrypt20                  | 1.9.4-3ubuntu3                          |
+| libgdbm-compat4              | 1.23-1                                  |
+| libgdbm6                     | 1.23-1                                  |
+| libgfortran-11-dev           | 11.4.0-1ubuntu1~22.04                   |
+| libgfortran5                 | 12.3.0-1ubuntu1~22.04                   |
+| libgirepository-1.0-1        | 1.72.0-1                                |
+| libgit2-1.1                  | 1.1.0+dfsg.1-4.1build1                  |
+| libgit2-dev                  | 1.1.0+dfsg.1-4.1build1                  |
+| libgl1                       | 1.4.0-1                                 |
+| libgl1-mesa-dri              | 23.0.4-0ubuntu1~22.04.1                 |
+| libglapi-mesa                | 23.0.4-0ubuntu1~22.04.1                 |
+| libglib2.0-0                 | 2.72.4-0ubuntu2.2                       |
+| libglib2.0-bin               | 2.72.4-0ubuntu2.2                       |
+| libglib2.0-data              | 2.72.4-0ubuntu2.2                       |
+| libglib2.0-dev               | 2.72.4-0ubuntu2.2                       |
+| libglib2.0-dev-bin           | 2.72.4-0ubuntu2.2                       |
+| libglvnd0                    | 1.4.0-1                                 |
+| libglx-mesa0                 | 23.0.4-0ubuntu1~22.04.1                 |
+| libglx0                      | 1.4.0-1                                 |
+| libgmp10                     | 2:6.2.1+dfsg-3ubuntu1                   |
+| libgnutls30                  | 3.7.3-4ubuntu1.4                        |
+| libgomp1                     | 12.3.0-1ubuntu1~22.04                   |
+| libgpg-error0                | 1.43-3                                  |
+| libgraphite2-3               | 1.3.14-1build2                          |
+| libgraphite2-dev             | 1.3.14-1build2                          |
+| libgssapi-krb5-2             | 1.19.2-2ubuntu0.3                       |
+| libharfbuzz-dev              | 2.7.4-1ubuntu3.1                        |
+| libharfbuzz-gobject0         | 2.7.4-1ubuntu3.1                        |
+| libharfbuzz-icu0             | 2.7.4-1ubuntu3.1                        |
+| libharfbuzz0b                | 2.7.4-1ubuntu3.1                        |
+| libhogweed6                  | 3.7.3-1build2                           |
+| libhttp-parser-dev           | 2.9.4-4                                 |
+| libhttp-parser2.9            | 2.9.4-4                                 |
+| libice-dev                   | 2:1.0.10-1build2                        |
+| libice6                      | 2:1.0.10-1build2                        |
+| libicu-dev                   | 70.1-2                                  |
+| libicu70                     | 70.1-2                                  |
+| libidn2-0                    | 2.3.2-2build1                           |
+| libisl23                     | 0.24-2build1                            |
+| libitm1                      | 12.3.0-1ubuntu1~22.04                   |
+| libjbig-dev                  | 2.1-3.1ubuntu0.22.04.1                  |
+| libjbig0                     | 2.1-3.1ubuntu0.22.04.1                  |
+| libjpeg-dev                  | 8c-2ubuntu10                            |
+| libjpeg-turbo-progs          | 2.1.2-0ubuntu1                          |
+| libjpeg-turbo-test           | 2.1.2-0ubuntu1                          |
+| libjpeg-turbo8               | 2.1.2-0ubuntu1                          |
+| libjpeg-turbo8-dbg           | 2.1.2-0ubuntu1                          |
+| libjpeg-turbo8-dev           | 2.1.2-0ubuntu1                          |
+| libjpeg8                     | 8c-2ubuntu10                            |
+| libjpeg8-dev                 | 8c-2ubuntu10                            |
+| libjq1                       | 1.6-2.1ubuntu3                          |
+| libjs-jquery                 | 3.6.0+dfsg+~3.5.13-1                    |
+| libjs-sphinxdoc              | 4.3.2-1                                 |
+| libjs-underscore             | 1.13.2~dfsg-2                           |
+| libk5crypto3                 | 1.19.2-2ubuntu0.3                       |
+| libkeyutils1                 | 1.6.1-2ubuntu3                          |
+| libkrb5-3                    | 1.19.2-2ubuntu0.3                       |
+| libkrb5support0              | 1.19.2-2ubuntu0.3                       |
+| libksba8                     | 1.6.0-2ubuntu0.2                        |
+| liblapack-dev                | 3.10.0-2ubuntu1                         |
+| liblapack3                   | 3.10.0-2ubuntu1                         |
+| libldap-2.5-0                | 2.5.16+dfsg-0ubuntu0.22.04.1            |
+| libllvm15                    | 1:15.0.7-0ubuntu0.22.04.3               |
+| liblsan0                     | 12.3.0-1ubuntu1~22.04                   |
+| liblttng-ust-common1         | 2.13.1-1ubuntu1                         |
+| liblttng-ust-ctl5            | 2.13.1-1ubuntu1                         |
+| liblttng-ust1                | 2.13.1-1ubuntu1                         |
+| liblz4-1                     | 1.9.3-2build2                           |
+| liblzma-dev                  | 5.2.5-2ubuntu1                          |
+| liblzma-doc                  | 5.2.5-2ubuntu1                          |
+| liblzma5                     | 5.2.5-2ubuntu1                          |
+| liblzo2-2                    | 2.10-2build3                            |
+| libmagic-mgc                 | 1:5.41-3ubuntu0.1                       |
+| libmagic1                    | 1:5.41-3ubuntu0.1                       |
+| libmbedcrypto7               | 2.28.0-1build1                          |
+| libmbedtls-dev               | 2.28.0-1build1                          |
+| libmbedtls14                 | 2.28.0-1build1                          |
+| libmbedx509-1                | 2.28.0-1build1                          |
+| libmd0                       | 1.0.4-1build1                           |
+| libmnl0                      | 1.0.4-3build2                           |
+| libmount-dev                 | 2.37.2-4ubuntu3                         |
+| libmount1                    | 2.37.2-4ubuntu3                         |
+| libmpc3                      | 1.2.1-2build1                           |
+| libmpdec3                    | 2.5.1-2build2                           |
+| libmpfr6                     | 4.1.0-3build3                           |
+| libncurses6                  | 6.3-2ubuntu0.1                          |
+| libncursesw6                 | 6.3-2ubuntu0.1                          |
+| libnettle8                   | 3.7.3-1build2                           |
+| libnghttp2-14                | 1.43.0-1ubuntu0.1                       |
+| libnl-3-200                  | 3.5.0-0.1                               |
+| libnl-genl-3-200             | 3.5.0-0.1                               |
+| libnpth0                     | 1.6-3build2                             |
+| libnsl-dev                   | 1.3.0-2build2                           |
+| libnsl2                      | 1.3.0-2build2                           |
+| libnuma1                     | 2.0.14-3ubuntu2                         |
+| libonig5                     | 6.9.7.1-2build1                         |
+| libopenblas-dev              | 0.3.20+ds-1                             |
+| libopenblas-pthread-dev      | 0.3.20+ds-1                             |
+| libopenblas0                 | 0.3.20+ds-1                             |
+| libopenblas0-pthread         | 0.3.20+ds-1                             |
+| libp11-kit0                  | 0.24.0-6build1                          |
+| libpam-modules               | 1.4.0-11ubuntu2.4                       |
+| libpam-modules-bin           | 1.4.0-11ubuntu2.4                       |
+| libpam-runtime               | 1.4.0-11ubuntu2.4                       |
+| libpam0g                     | 1.4.0-11ubuntu2.4                       |
+| libpango-1.0-0               | 1.50.6+ds-2ubuntu1                      |
+| libpangocairo-1.0-0          | 1.50.6+ds-2ubuntu1                      |
+| libpangoft2-1.0-0            | 1.50.6+ds-2ubuntu1                      |
+| libpciaccess0                | 0.16-3                                  |
+| libpcre16-3                  | 2:8.39-13ubuntu0.22.04.1                |
+| libpcre2-16-0                | 10.39-3ubuntu0.1                        |
+| libpcre2-32-0                | 10.39-3ubuntu0.1                        |
+| libpcre2-8-0                 | 10.39-3ubuntu0.1                        |
+| libpcre2-dev                 | 10.39-3ubuntu0.1                        |
+| libpcre2-posix3              | 10.39-3ubuntu0.1                        |
+| libpcre3                     | 2:8.39-13ubuntu0.22.04.1                |
+| libpcre3-dev                 | 2:8.39-13ubuntu0.22.04.1                |
+| libpcre32-3                  | 2:8.39-13ubuntu0.22.04.1                |
+| libpcrecpp0v5                | 2:8.39-13ubuntu0.22.04.1                |
+| libperl5.34                  | 5.34.0-3ubuntu1.3                       |
+| libpipeline1                 | 1.5.5-1                                 |
+| libpixman-1-0                | 0.40.0-1ubuntu0.22.04.1                 |
+| libpixman-1-dev              | 0.40.0-1ubuntu0.22.04.1                 |
+| libpng-dev                   | 1.6.37-3build5                          |
+| libpng16-16                  | 1.6.37-3build5                          |
+| libpopt0                     | 1.18-3build1                            |
+| libprocps8                   | 2:3.3.17-6ubuntu2.1                     |
+| libpsl5                      | 0.21.0-1.2build2                        |
+| libpthread-stubs0-dev        | 0.4-1build2                             |
+| libpython3-dev               | 3.10.6-1~22.04                          |
+| libpython3-stdlib            | 3.10.6-1~22.04                          |
+| libpython3.10                | 3.10.12-1~22.04.3                       |
+| libpython3.10-dev            | 3.10.12-1~22.04.3                       |
+| libpython3.10-minimal        | 3.10.12-1~22.04.3                       |
+| libpython3.10-stdlib         | 3.10.12-1~22.04.3                       |
+| libquadmath0                 | 12.3.0-1ubuntu1~22.04                   |
+| libreadline8                 | 8.1.2-1                                 |
+| librtmp1                     | 2.4+20151223.gitfa8646d.1-2build4       |
+| libsasl2-2                   | 2.1.27+dfsg2-3ubuntu1.2                 |
+| libsasl2-modules-db          | 2.1.27+dfsg2-3ubuntu1.2                 |
+| libseccomp2                  | 2.5.3-2ubuntu2                          |
+| libselinux1                  | 3.3-1build2                             |
+| libselinux1-dev              | 3.3-1build2                             |
+| libsemanage-common           | 3.3-1build2                             |
+| libsemanage2                 | 3.3-1build2                             |
+| libsensors-config            | 1:3.6.0-7ubuntu1                        |
+| libsensors5                  | 1:3.6.0-7ubuntu1                        |
+| libsepol-dev                 | 3.3-1build1                             |
+| libsepol2                    | 3.3-1build1                             |
+| libsm-dev                    | 2:1.2.3-1build2                         |
+| libsm6                       | 2:1.2.3-1build2                         |
+| libsmartcols1                | 2.37.2-4ubuntu3                         |
+| libsqlite3-0                 | 3.37.2-2ubuntu0.3                       |
+| libss2                       | 1.46.5-2ubuntu1.1                       |
+| libssh-4                     | 0.9.6-2ubuntu0.22.04.3                  |
+| libssh2-1                    | 1.10.0-3                                |
+| libssh2-1-dev                | 1.10.0-3                                |
+| libssl-dev                   | 3.0.2-0ubuntu1.12                       |
+| libssl3                      | 3.0.2-0ubuntu1.12                       |
+| libstdc++-11-dev             | 11.4.0-1ubuntu1~22.04                   |
+| libstdc++6                   | 12.3.0-1ubuntu1~22.04                   |
+| libsystemd0                  | 249.11-0ubuntu3.12                      |
+| libtasn1-6                   | 4.18.0-4build1                          |
+| libthai-data                 | 0.1.29-1build1                          |
+| libthai0                     | 0.1.29-1build1                          |
+| libtiff-dev                  | 4.3.0-6ubuntu0.7                        |
+| libtiff-doc                  | 4.3.0-6ubuntu0.7                        |
+| libtiff-opengl               | 4.3.0-6ubuntu0.7                        |
+| libtiff-tools                | 4.3.0-6ubuntu0.7                        |
+| libtiff5                     | 4.3.0-6ubuntu0.7                        |
+| libtiffxx5                   | 4.3.0-6ubuntu0.7                        |
+| libtinfo6                    | 6.3-2ubuntu0.1                          |
+| libtirpc-common              | 1.3.2-2ubuntu0.1                        |
+| libtirpc-dev                 | 1.3.2-2ubuntu0.1                        |
+| libtirpc3                    | 1.3.2-2ubuntu0.1                        |
+| libtsan0                     | 11.4.0-1ubuntu1~22.04                   |
+| libturbojpeg                 | 2.1.2-0ubuntu1                          |
+| libubsan1                    | 12.3.0-1ubuntu1~22.04                   |
+| libuchardet0                 | 0.0.7-1build2                           |
+| libudev1                     | 249.11-0ubuntu3.12                      |
+| libunistring2                | 1.0-1                                   |
+| libunwind8                   | 1.3.2-2build2.1                         |
+| libuuid1                     | 2.37.2-4ubuntu3                         |
+| libwebp7                     | 1.2.2-2ubuntu0.22.04.2                  |
+| libx11-6                     | 2:1.7.5-1ubuntu0.3                      |
+| libx11-data                  | 2:1.7.5-1ubuntu0.3                      |
+| libx11-dev                   | 2:1.7.5-1ubuntu0.3                      |
+| libx11-xcb1                  | 2:1.7.5-1ubuntu0.3                      |
+| libxau-dev                   | 1:1.0.9-1build5                         |
+| libxau6                      | 1:1.0.9-1build5                         |
+| libxcb-dri2-0                | 1.14-3ubuntu3                           |
+| libxcb-dri3-0                | 1.14-3ubuntu3                           |
+| libxcb-glx0                  | 1.14-3ubuntu3                           |
+| libxcb-present0              | 1.14-3ubuntu3                           |
+| libxcb-randr0                | 1.14-3ubuntu3                           |
+| libxcb-render0               | 1.14-3ubuntu3                           |
+| libxcb-render0-dev           | 1.14-3ubuntu3                           |
+| libxcb-shm0                  | 1.14-3ubuntu3                           |
+| libxcb-shm0-dev              | 1.14-3ubuntu3                           |
+| libxcb-sync1                 | 1.14-3ubuntu3                           |
+| libxcb-xfixes0               | 1.14-3ubuntu3                           |
+| libxcb1                      | 1.14-3ubuntu3                           |
+| libxcb1-dev                  | 1.14-3ubuntu3                           |
+| libxdmcp-dev                 | 1:1.1.3-0ubuntu5                        |
+| libxdmcp6                    | 1:1.1.3-0ubuntu5                        |
+| libxext-dev                  | 2:1.3.4-1build1                         |
+| libxext6                     | 2:1.3.4-1build1                         |
+| libxfixes3                   | 1:6.0.0-1                               |
+| libxi6                       | 2:1.8-1build1                           |
+| libxml2                      | 2.9.13+dfsg-1ubuntu0.3                  |
+| libxml2-dev                  | 2.9.13+dfsg-1ubuntu0.3                  |
+| libxrender-dev               | 1:0.9.10-1build4                        |
+| libxrender1                  | 1:0.9.10-1build4                        |
+| libxshmfence1                | 1.3-1build4                             |
+| libxtables12                 | 1.8.7-1ubuntu5.1                        |
+| libxxf86vm1                  | 1:1.1.4-1build3                         |
+| libxxhash0                   | 0.8.1-1                                 |
+| libzstd1                     | 1.4.8+dfsg-3build1                      |
+| linux-libc-dev               | 5.15.0-91.101                           |
+| locales                      | 2.35-0ubuntu3.6                         |
+| login                        | 1:4.8.1-2ubuntu2.1                      |
+| logsave                      | 1.46.5-2ubuntu1.1                       |
+| lsb-base                     | 11.1.0ubuntu4                           |
+| lsb-release                  | 11.1.0ubuntu4                           |
+| lsof                         | 4.93.2+dfsg-1.1build2                   |
+| make                         | 4.3-4.1build1                           |
+| man-db                       | 2.10.2-1                                |
+| manpages                     | 5.10-1ubuntu1                           |
+| manpages-dev                 | 5.10-1ubuntu1                           |
+| mawk                         | 1.3.4.20200120-3                        |
+| media-types                  | 7.0.0                                   |
+| mount                        | 2.37.2-4ubuntu3                         |
+| nano                         | 6.2-1                                   |
+| ncdu                         | 1.15.1-1                                |
+| ncurses-base                 | 6.3-2ubuntu0.1                          |
+| ncurses-bin                  | 6.3-2ubuntu0.1                          |
+| net-tools                    | 1.60+git20181103.0eebece-1ubuntu5       |
+| ocaml-base                   | 4.13.1-3ubuntu1                         |
+| openssh-client               | 1:8.9p1-3ubuntu0.6                      |
+| openssl                      | 3.0.2-0ubuntu1.12                       |
+| pandoc                       | 3.1.11.1-1                              |
+| passwd                       | 1:4.8.1-2ubuntu2.1                      |
+| perl                         | 5.34.0-3ubuntu1.3                       |
+| perl-base                    | 5.34.0-3ubuntu1.3                       |
+| perl-modules-5.34            | 5.34.0-3ubuntu1.3                       |
+| pinentry-curses              | 1.1.1-1build2                           |
+| pkg-config                   | 0.29.2-1ubuntu3                         |
+| procps                       | 2:3.3.17-6ubuntu2.1                     |
+| psmisc                       | 23.4-2build3                            |
+| python3                      | 3.10.6-1~22.04                          |
+| python3-dev                  | 3.10.6-1~22.04                          |
+| python3-distutils            | 3.10.8-1~22.04                          |
+| python3-lib2to3              | 3.10.8-1~22.04                          |
+| python3-minimal              | 3.10.6-1~22.04                          |
+| python3-pip                  | 22.0.2+dfsg-1ubuntu0.4                  |
+| python3-pkg-resources        | 59.6.0-1.2ubuntu0.22.04.1               |
+| python3-setuptools           | 59.6.0-1.2ubuntu0.22.04.1               |
+| python3-wheel                | 0.37.1-2ubuntu0.22.04.1                 |
+| python3.10                   | 3.10.12-1~22.04.3                       |
+| python3.10-dev               | 3.10.12-1~22.04.3                       |
+| python3.10-minimal           | 3.10.12-1~22.04.3                       |
+| readline-common              | 8.1.2-1                                 |
+| rpcsvc-proto                 | 1.4.2-0ubuntu6                          |
+| rsync                        | 3.2.7-0ubuntu0.22.04.2                  |
+| sed                          | 4.8-1ubuntu2                            |
+| sensible-utils               | 0.0.17                                  |
+| strace                       | 5.16-0ubuntu3                           |
+| sudo                         | 1.9.9-1ubuntu2.4                        |
+| sysvinit-utils               | 3.01-1ubuntu1                           |
+| tar                          | 1.34+dfsg-1ubuntu0.1.22.04.2            |
+| tree                         | 2.0.2-1                                 |
+| tzdata                       | 2023d-0ubuntu0.22.04                    |
+| ubuntu-keyring               | 2021.03.26                              |
+| ucf                          | 3.0043                                  |
+| unzip                        | 6.0-26ubuntu3.1                         |
+| usrmerge                     | 25ubuntu2                               |
+| util-linux                   | 2.37.2-4ubuntu3                         |
+| uuid-dev                     | 2.37.2-4ubuntu3                         |
+| vim-common                   | 2:8.2.3995-1ubuntu2.15                  |
+| vim-tiny                     | 2:8.2.3995-1ubuntu2.15                  |
+| wget                         | 1.21.2-2ubuntu1                         |
+| x11-common                   | 1:7.7+23ubuntu2                         |
+| x11proto-dev                 | 2021.5-1                                |
+| xorg-sgml-doctools           | 1:1.11-1.1                              |
+| xtrans-dev                   | 1.4.0-1                                 |
+| xxd                          | 2:8.2.3995-1ubuntu2.15                  |
+| xz-utils                     | 5.2.5-2ubuntu1                          |
+| zip                          | 3.0-12build2                            |
+| zlib1g                       | 1:1.2.11.dfsg-2ubuntu9.2                |
+| zlib1g-dev                   | 1:1.2.11.dfsg-2ubuntu9.2                |
+| zsh                          | 5.8.1-1                                 |
+| zsh-common                   | 5.8.1-1                                 |
+
+### R packages
+
+| package        | version    |
+|:---------------|:-----------|
+| askpass        | 1.1        |
+| backports      | 1.4.1      |
+| base64enc      | 0.1-3      |
+| brew           | 1.0-8      |
+| brio           | 1.1.3      |
+| bslib          | 0.4.2      |
+| cachem         | 1.0.7      |
+| callr          | 3.7.3      |
+| cli            | 3.6.1      |
+| clipr          | 0.8.0      |
+| collections    | 0.3.7      |
+| commonmark     | 1.9.0      |
+| crayon         | 1.5.2      |
+| credentials    | 1.3.2      |
+| curl           | 5.0.0      |
+| cyclocomp      | 1.1.0      |
+| desc           | 1.4.2      |
+| devtools       | 2.4.5      |
+| diffobj        | 0.3.5      |
+| digest         | 0.6.31     |
+| docopt         | 0.7.1      |
+| downlit        | 0.4.2      |
+| ellipsis       | 0.3.2      |
+| evaluate       | 0.20       |
+| fansi          | 1.0.4      |
+| fastmap        | 1.1.1      |
+| fontawesome    | 0.5.1      |
+| fs             | 1.6.1      |
+| gert           | 1.9.2      |
+| gh             | 1.4.0      |
+| gitcreds       | 0.1.2      |
+| glue           | 1.6.2      |
+| highr          | 0.10       |
+| htmltools      | 0.5.5      |
+| htmlwidgets    | 1.6.2      |
+| httpgd         | 1.3.1      |
+| httpuv         | 1.6.9      |
+| httr           | 1.4.5      |
+| httr2          | 0.2.2      |
+| ini            | 0.3.1      |
+| jquerylib      | 0.1.4      |
+| jsonlite       | 1.8.4      |
+| knitr          | 1.42       |
+| languageserver | 0.3.15     |
+| later          | 1.3.0      |
+| lazyeval       | 0.2.2      |
+| lifecycle      | 1.0.3      |
+| lintr          | 3.0.2      |
+| littler        | 0.3.18     |
+| magrittr       | 2.0.3      |
+| memoise        | 2.0.1      |
+| mime           | 0.12       |
+| miniUI         | 0.1.1.1    |
+| openssl        | 2.0.6      |
+| pak            | 0.7.1.9000 |
+| pillar         | 1.9.0      |
+| pkgbuild       | 1.4.0      |
+| pkgconfig      | 2.0.3      |
+| pkgdown        | 2.0.7      |
+| pkgload        | 1.3.2      |
+| praise         | 1.0.0      |
+| prettyunits    | 1.1.1      |
+| processx       | 3.8.1      |
+| profvis        | 0.3.7      |
+| promises       | 1.2.0.1    |
+| ps             | 1.7.5      |
+| purrr          | 1.0.1      |
+| R.cache        | 0.16.0     |
+| R.methodsS3    | 1.8.2      |
+| R.oo           | 1.25.0     |
+| R.utils        | 2.12.2     |
+| R6             | 2.5.1      |
+| ragg           | 1.2.5      |
+| rappdirs       | 0.3.3      |
+| rcmdcheck      | 1.4.0      |
+| Rcpp           | 1.0.10     |
+| rematch2       | 2.1.2      |
+| remotes        | 2.4.2      |
+| renv           | 0.17.3     |
+| rex            | 1.2.1      |
+| rlang          | 1.1.0      |
+| rmarkdown      | 2.21       |
+| roxygen2       | 7.2.3      |
+| rprojroot      | 2.0.3      |
+| rstudioapi     | 0.14       |
+| rversions      | 2.1.2      |
+| sass           | 0.4.5      |
+| sessioninfo    | 1.2.2      |
+| shiny          | 1.7.4      |
+| sourcetools    | 0.1.7-1    |
+| stringi        | 1.7.12     |
+| stringr        | 1.5.0      |
+| styler         | 1.9.1      |
+| sys            | 3.4.1      |
+| systemfonts    | 1.0.4      |
+| testthat       | 3.1.7      |
+| textshaping    | 0.3.6      |
+| tibble         | 3.2.1      |
+| tinytex        | 0.45       |
+| urlchecker     | 1.0.1      |
+| usethis        | 2.1.6      |
+| utf8           | 1.2.3      |
+| vctrs          | 0.6.2      |
+| vscDebugger    | 0.5.2      |
+| waldo          | 0.4.0      |
+| whisker        | 0.4.1      |
+| withr          | 2.5.0      |
+| xfun           | 0.38       |
+| xml2           | 1.3.3      |
+| xmlparsedata   | 1.0.5      |
+| xopen          | 1.0.0      |
+| xtable         | 1.8-4      |
+| yaml           | 2.3.7      |
+| zip            | 2.3.0      |
+| base           | 4.2.3      |
+| boot           | 1.3-28.1   |
+| class          | 7.3-21     |
+| cluster        | 2.1.4      |
+| codetools      | 0.2-19     |
+| compiler       | 4.2.3      |
+| datasets       | 4.2.3      |
+| foreign        | 0.8-84     |
+| graphics       | 4.2.3      |
+| grDevices      | 4.2.3      |
+| grid           | 4.2.3      |
+| KernSmooth     | 2.23-20    |
+| lattice        | 0.20-45    |
+| MASS           | 7.3-58.2   |
+| Matrix         | 1.5-3      |
+| methods        | 4.2.3      |
+| mgcv           | 1.8-42     |
+| nlme           | 3.1-162    |
+| nnet           | 7.3-18     |
+| parallel       | 4.2.3      |
+| rpart          | 4.1.19     |
+| spatial        | 7.3-16     |
+| splines        | 4.2.3      |
+| stats          | 4.2.3      |
+| stats4         | 4.2.3      |
+| survival       | 3.5-3      |
+| tcltk          | 4.2.3      |
+| tools          | 4.2.3      |
+| utils          | 4.2.3      |
+
+### Python3 pip packages
+
+| package        | version |
+|:---------------|:--------|
+| cffi           | 1.16.0  |
+| packaging      | 23.2    |
+| pip            | 22.0.2  |
+| prompt-toolkit | 3.0.43  |
+| pycparser      | 2.21    |
+| Pygments       | 2.17.2  |
+| radian         | 0.6.11  |
+| rchitect       | 0.4.6   |
+| setuptools     | 59.6.0  |
+| six            | 1.16.0  |
+| wcwidth        | 0.2.13  |
+| wheel          | 0.37.1  |
