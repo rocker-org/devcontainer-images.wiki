@@ -1,6 +1,6 @@
 f3e0ae87e301
 ================
-2024-01-24 07:09:18 UTC
+2024-02-03 18:15:30 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -14,7 +14,7 @@ f3e0ae87e301
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`a9c28d2`](https://github.com/rocker-org/devcontainer-images/tree/a9c28d2b89cc7ab2d4f3b546ca0168c241391112),
+[`16d3865`](https://github.com/rocker-org/devcontainer-images/tree/16d3865802d6bff7c153b33eb93d8a8a28f6c739),
 and based on the amd64 architecture image.*
 
 ## Image info

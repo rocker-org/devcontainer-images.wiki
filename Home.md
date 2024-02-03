@@ -1,11 +1,11 @@
 History of published images
 ================
-2024-01-24 07:09:19 UTC
+2024-02-03 18:15:31 UTC
 
 This wiki contains information about images built from this repository.
 
 *This page was generated from
-[`a9c28d2`](https://github.com/rocker-org/devcontainer-images/tree/a9c28d2b89cc7ab2d4f3b546ca0168c241391112).*
+[`16d3865`](https://github.com/rocker-org/devcontainer-images/tree/16d3865802d6bff7c153b33eb93d8a8a28f6c739).*
 
 ## Active tagged images
 
