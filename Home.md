@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-02-03 19:43:57 UTC
+2024-03-13 03:55:01 UTC
 
 This wiki contains information about images built from this repository.
 
@@ -16,11 +16,11 @@ detailed information about each image.
 
 | BaseImage                       | RepoTags                                                                                            | ID                                            | CreatedTime         |
 |:--------------------------------|:----------------------------------------------------------------------------------------------------|:----------------------------------------------|:--------------------|
-| docker.io/rocker/r-ver:4.3      | `ghcr.io/rocker-org/devcontainer/r-ver:4.3`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4`           | [f3e0ae87e301](./r-ver_4.3_f3e0ae87e301)      | 2024-01-24 05:37:22 |
-| docker.io/rocker/r-ver:4.2      | `ghcr.io/rocker-org/devcontainer/r-ver:4.2`                                                         | [4748a0d4fbc1](./r-ver_4.2_4748a0d4fbc1)      | 2024-02-03 18:14:45 |
-| docker.io/rocker/tidyverse:4.3  | `ghcr.io/rocker-org/devcontainer/tidyverse:4.3`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4`   | [1c48d3897604](./tidyverse_4.3_1c48d3897604)  | 2024-01-24 05:37:27 |
-| docker.io/rocker/tidyverse:4.2  | `ghcr.io/rocker-org/devcontainer/tidyverse:4.2`                                                     | [d2e7b6f83389](./tidyverse_4.2_d2e7b6f83389)  | 2024-02-03 18:13:59 |
-| docker.io/rocker/geospatial:4.3 | `ghcr.io/rocker-org/devcontainer/geospatial:4.3`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [554e8cf24649](./geospatial_4.3_554e8cf24649) | 2024-01-24 05:37:54 |
-| docker.io/rocker/geospatial:4.2 | `ghcr.io/rocker-org/devcontainer/geospatial:4.2`                                                    | [30ae36db2f89](./geospatial_4.2_30ae36db2f89) | 2024-02-03 18:15:03 |
+| docker.io/rocker/r-ver:4.3      | `ghcr.io/rocker-org/devcontainer/r-ver:4.3`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4`           | [71f703748adf](./r-ver_4.3_71f703748adf)      | 2024-03-13 02:24:24 |
+| docker.io/rocker/r-ver:4.2      | `ghcr.io/rocker-org/devcontainer/r-ver:4.2`                                                         | [59546e974a29](./r-ver_4.2_59546e974a29)      | 2024-03-13 02:24:30 |
+| docker.io/rocker/tidyverse:4.3  | `ghcr.io/rocker-org/devcontainer/tidyverse:4.3`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4`   | [bd244d5fab26](./tidyverse_4.3_bd244d5fab26)  | 2024-03-13 02:23:50 |
+| docker.io/rocker/tidyverse:4.2  | `ghcr.io/rocker-org/devcontainer/tidyverse:4.2`                                                     | [201dcaa95897](./tidyverse_4.2_201dcaa95897)  | 2024-03-13 02:23:21 |
+| docker.io/rocker/geospatial:4.3 | `ghcr.io/rocker-org/devcontainer/geospatial:4.3`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [bf76b5cb5107](./geospatial_4.3_bf76b5cb5107) | 2024-03-13 02:23:50 |
+| docker.io/rocker/geospatial:4.2 | `ghcr.io/rocker-org/devcontainer/geospatial:4.2`                                                    | [c8dbd828ac16](./geospatial_4.2_c8dbd828ac16) | 2024-03-13 02:23:48 |
 
 </div>
