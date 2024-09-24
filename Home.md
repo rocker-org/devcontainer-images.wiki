@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-06-29 10:42:05 UTC
+2024-09-24 15:56:30 UTC
 
 This wiki contains information about images built from this repository.
 
@@ -16,11 +16,11 @@ detailed information about each image.
 
 | BaseImage | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| docker.io/rocker/r-ver:4.4 | `ghcr.io/rocker-org/devcontainer/r-ver:4.4`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [0e322b64a365](./r-ver_4.4_0e322b64a365) | 2024-06-29 09:11:55 |
-| docker.io/rocker/r-ver:4.3 | `ghcr.io/rocker-org/devcontainer/r-ver:4.3` | [b434f664f92f](./r-ver_4.3_b434f664f92f) | 2024-06-29 09:11:47 |
-| docker.io/rocker/tidyverse:4.4 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.4`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4` | [e000a2b100c2](./tidyverse_4.4_e000a2b100c2) | 2024-06-29 09:11:18 |
-| docker.io/rocker/tidyverse:4.3 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.3` | [b3caf6de6b30](./tidyverse_4.3_b3caf6de6b30) | 2024-06-29 09:11:36 |
-| docker.io/rocker/geospatial:4.4 | `ghcr.io/rocker-org/devcontainer/geospatial:4.4`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [36e3bc781131](./geospatial_4.4_36e3bc781131) | 2024-06-29 09:11:26 |
-| docker.io/rocker/geospatial:4.3 | `ghcr.io/rocker-org/devcontainer/geospatial:4.3` | [23b5a337de5e](./geospatial_4.3_23b5a337de5e) | 2024-06-29 09:12:08 |
+| docker.io/rocker/r-ver:4.4 | `ghcr.io/rocker-org/devcontainer/r-ver:4.4`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [5b3cecba4ef9](./r-ver_4.4_5b3cecba4ef9) | 2024-09-24 14:27:29 |
+| docker.io/rocker/r-ver:4.3 | `ghcr.io/rocker-org/devcontainer/r-ver:4.3` | [1846a6c79deb](./r-ver_4.3_1846a6c79deb) | 2024-09-24 14:27:50 |
+| docker.io/rocker/tidyverse:4.4 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.4`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4` | [ec1974371914](./tidyverse_4.4_ec1974371914) | 2024-09-24 14:26:55 |
+| docker.io/rocker/tidyverse:4.3 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.3` | [090381a4f7bf](./tidyverse_4.3_090381a4f7bf) | 2024-09-24 14:27:48 |
+| docker.io/rocker/geospatial:4.4 | `ghcr.io/rocker-org/devcontainer/geospatial:4.4`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [835a1c3956bc](./geospatial_4.4_835a1c3956bc) | 2024-09-24 14:27:16 |
+| docker.io/rocker/geospatial:4.3 | `ghcr.io/rocker-org/devcontainer/geospatial:4.3` | [bc1432159787](./geospatial_4.3_bc1432159787) | 2024-09-24 14:27:40 |
 
 </div>
