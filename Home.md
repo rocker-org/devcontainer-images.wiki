@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-11-03 00:14:28 UTC
+2024-11-04 02:53:44 UTC
 
 This wiki contains information about images built from this repository.
 
@@ -16,7 +16,7 @@ detailed information about each image.
 
 | BaseImage | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| docker.io/rocker/r-ver:4.4 | `ghcr.io/rocker-org/devcontainer/r-ver:4.4`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [5b3cecba4ef9](./r-ver_4.4_5b3cecba4ef9) | 2024-09-24 14:27:29 |
+| docker.io/rocker/r-ver:4.4 | `ghcr.io/rocker-org/devcontainer/r-ver:4.4`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [1e7d3a6343bc](./r-ver_4.4_1e7d3a6343bc) | 2024-11-04 00:53:18 |
 | docker.io/rocker/r-ver:4.3 | `ghcr.io/rocker-org/devcontainer/r-ver:4.3` | [234550ba9da9](./r-ver_4.3_234550ba9da9) | 2024-10-31 21:15:15 |
 | docker.io/rocker/tidyverse:4.4 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.4`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4` | [77b0f80acc2c](./tidyverse_4.4_77b0f80acc2c) | 2024-10-31 21:14:32 |
 | docker.io/rocker/tidyverse:4.3 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.3` | [7b08e0f273a8](./tidyverse_4.3_7b08e0f273a8) | 2024-10-31 21:15:19 |
