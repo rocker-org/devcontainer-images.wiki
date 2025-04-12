@@ -1,6 +1,6 @@
 e0d8f5a48fea
 ================
-2025-04-12 14:15:28 UTC
+2025-04-12 14:46:03 UTC
 
 - [Image info](#image-info)
 - [Dev Container info](#dev-container-info)
@@ -13,7 +13,7 @@ e0d8f5a48fea
   - [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`0013f03`](https://github.com/rocker-org/devcontainer-images/tree/0013f037ba4919ed87af4b813d1e2deaeda06487),
+[`dca7b14`](https://github.com/rocker-org/devcontainer-images/tree/dca7b1439c037e69c0a80422de876b49f11f34c8),
 and based on the amd64 architecture image.*
 
 ## Image info
