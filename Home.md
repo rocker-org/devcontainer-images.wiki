@@ -1,6 +1,6 @@
 History of published images
 ================
-2025-09-14 17:36:10 UTC
+2025-09-20 14:07:12 UTC
 
 This wiki contains information about images built from this repository.
 
@@ -16,8 +16,8 @@ detailed information about each image.
 
 | BaseImage | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| docker.io/rocker/r-ver:4.5 | `ghcr.io/rocker-org/devcontainer/r-ver:4.5`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [b1dab1a20728](./r-ver_4.5_b1dab1a20728) | 2025-09-14 17:26:53 |
-| docker.io/rocker/tidyverse:4.5 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.5`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4` | [d1be1a2d96b5](./tidyverse_4.5_d1be1a2d96b5) | 2025-09-14 17:26:52 |
-| docker.io/rocker/geospatial:4.5 | `ghcr.io/rocker-org/devcontainer/geospatial:4.5`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [2116cba554c9](./geospatial_4.5_2116cba554c9) | 2025-09-14 17:27:36 |
+| docker.io/rocker/r-ver:4.5 | `ghcr.io/rocker-org/devcontainer/r-ver:4.5`<br/>`ghcr.io/rocker-org/devcontainer/r-ver:4` | [0245fd5f5bde](./r-ver_4.5_0245fd5f5bde) | 2025-09-20 14:02:48 |
+| docker.io/rocker/tidyverse:4.5 | `ghcr.io/rocker-org/devcontainer/tidyverse:4.5`<br/>`ghcr.io/rocker-org/devcontainer/tidyverse:4` | [962a861fdf88](./tidyverse_4.5_962a861fdf88) | 2025-09-20 14:02:38 |
+| docker.io/rocker/geospatial:4.5 | `ghcr.io/rocker-org/devcontainer/geospatial:4.5`<br/>`ghcr.io/rocker-org/devcontainer/geospatial:4` | [207de3d6c233](./geospatial_4.5_207de3d6c233) | 2025-09-20 14:03:03 |
 
 </div>
